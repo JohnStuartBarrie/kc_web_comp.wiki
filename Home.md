@@ -1,5 +1,5 @@
-Welcome to the kc_web_comp wiki!
+# Welcome to the kc_web_comp wiki!
 
-Project Objective
+## Project Objective
 
 Recreating KoolCapture to explore web components 
